@@ -413,3 +413,10 @@ C:\Users\nguyen.nguyen\Downloads\MvcMovie_Core\89252020066_NguyenThiKimNguyen\bi
 C:\Users\nguyen.nguyen\Downloads\MvcMovie_Core\89252020066_NguyenThiKimNguyen\bin\Debug\net10.0\runtimes\win-arm64\native\msalruntime_arm64.dll
 C:\Users\nguyen.nguyen\Downloads\MvcMovie_Core\89252020066_NguyenThiKimNguyen\bin\Debug\net10.0\runtimes\win-x64\native\msalruntime.dll
 C:\Users\nguyen.nguyen\Downloads\MvcMovie_Core\89252020066_NguyenThiKimNguyen\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\nguyen.nguyen\Downloads\MvcMovie_Core\89252020066_NguyenThiKimNguyen\obj\Debug\net10.0\89252020066_NguyenThiKimNguyen.sourcelink.json
+C:\Users\nguyen.nguyen\Downloads\MvcMovie_Core\89252020066_NguyenThiKimNguyen\bin\Debug\net10.0\publish\web.config
+C:\Users\nguyen.nguyen\Downloads\MvcMovie_Core\89252020066_NguyenThiKimNguyen\bin\Debug\net10.0\publish\89252020066_NguyenThiKimNguyen.deps.json
+C:\Users\nguyen.nguyen\Downloads\MvcMovie_Core\89252020066_NguyenThiKimNguyen\bin\Debug\net10.0\publish\89252020066_NguyenThiKimNguyen.runtimeconfig.json
+C:\Users\nguyen.nguyen\Downloads\MvcMovie_Core\89252020066_NguyenThiKimNguyen\bin\Debug\net10.0\publish\89252020066_NguyenThiKimNguyen.staticwebassets.endpoints.json
+C:\Users\nguyen.nguyen\Downloads\MvcMovie_Core\89252020066_NguyenThiKimNguyen\bin\Debug\net10.0\publish\appsettings.Development.json
+C:\Users\nguyen.nguyen\Downloads\MvcMovie_Core\89252020066_NguyenThiKimNguyen\bin\Debug\net10.0\publish\appsettings.json
