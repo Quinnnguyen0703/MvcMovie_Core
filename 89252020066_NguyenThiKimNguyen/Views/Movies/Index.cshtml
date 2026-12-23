@@ -1,32 +1,51 @@
 @model IEnumerable<_89252020066_NguyenThiKimNguyen.Models.Movie>
 
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = "Trang chủ";
 }
 
-<h2>89252020066 - Nguyễn Thị Kim Nguyên</h2>
-<div class="container">
-<div class="row grid-demo">
-@foreach (var item in Model)
-{
-    <div class="col-md-4 mb-4">
-    <img src="@item.PicturePath" style="width: 200px;" />
-    <p>@Html.DisplayNameFor(model => model.Title):
-    @Html.DisplayFor(modelItem => item.Title)</p>
-    <p>@Html.DisplayNameFor(model => model.Rated):
-    @Html.DisplayFor(modelItem => item.Rated)</p>
-    <p>@Html.DisplayNameFor(model => model.Price):
-    @Html.DisplayFor(modelItem => item.Price)</p>
-    <p>@Html.DisplayNameFor(model => model.Summary):
-    @Html.DisplayFor(modelItem => item.Summary)</p>
-    <p>@Html.DisplayNameFor(model => model.ReleaseDate):
-    @item.ReleaseDate.ToString("dd/MM/yyyy")</p>
-    <p>@Html.DisplayNameFor(model => model.Genre):
-    @Html.DisplayFor(modelItem => item.GenreObj.Name)</p>
-
-    <a class="btn btn-primary" asp-action="AddToCart" asp-route-id="@item.ID">Mua</a>
-
+<section class="cinema-hero">
+    <div class="hero-beams"></div>
+    <div class="container hero-content">
+        <span class="hero-kicker">KIM NGUYÊN PRESENTS</span>
+        <h1>Điện ảnh<br /><em>dành cho bạn</em></h1>
+        <p>Khám phá những câu chuyện đáng nhớ, cập nhật những tác phẩm nổi bật và lựa chọn trải nghiệm của riêng bạn.</p>
+        <a href="#now-showing" class="hero-button">KHÁM PHÁ NGAY <span>→</span></a>
     </div>
-}
-</div>
-</div>
+</section>
+
+<section class="movie-section" id="now-showing">
+    <div class="container">
+        <div class="section-heading">
+            <div>
+                <span class="section-kicker">BẢNG CHỌN ĐỘC QUYỀN</span>
+                <h2>Phim nổi bật</h2>
+            </div>
+            <a asp-controller="Movies" asp-action="Index" class="view-all">XEM TẤT CẢ <span>→</span></a>
+        </div>
+
+        <div class="row g-4 movie-grid">
+        @foreach (var item in Model)
+        {
+            <div class="col-6 col-md-4 col-lg-3">
+                <article class="movie-card">
+                    <a asp-action="Details" asp-route-id="@item.ID" class="poster-link">
+                        <img class="movie-poster" src="@item.PicturePath" alt="Poster @item.Title" loading="lazy" />
+                        <span class="movie-rating">★ @item.Rated.ToString("0.0")</span>
+                    </a>
+                    <div class="movie-card-body">
+                        <span class="movie-genre">@item.GenreObj?.Name</span>
+                        <h3><a asp-action="Details" asp-route-id="@item.ID">@item.Title</a></h3>
+                        <p class="movie-summary">@item.Summary</p>
+                        <div class="movie-meta">
+                            <span>@item.ReleaseDate.ToString("dd/MM/yyyy")</span>
+                            <strong>@item.Price.ToString("N0") ₫</strong>
+                        </div>
+                        <a class="buy-button" asp-action="AddToCart" asp-route-id="@item.ID">THÊM GIỎ HÀNG</a>
+                    </div>
+                </article>
+            </div>
+        }
+        </div>
+    </div>
+</section>

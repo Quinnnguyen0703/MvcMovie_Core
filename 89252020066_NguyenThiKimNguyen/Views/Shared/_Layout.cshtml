@@ -1,46 +1,51 @@
 ﻿<!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - _89252020066_NguyenThiKimNguyen</title>
+    <title>@ViewData["Title"] - Kim Nguyên Cinema</title>
     <script type="importmap"></script>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/_89252020066_NguyenThiKimNguyen.styles.css" asp-append-version="true" />
 </head>
-<body>
-    <header>
-        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
-            <div class="container-fluid">
-                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">_89252020066_NguyenThiKimNguyen</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
-                        aria-expanded="false" aria-label="Toggle navigation">
+<body class="cinema-body">
+    <header class="cinema-header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container cinema-nav">
+                <a class="navbar-brand cinema-brand" asp-controller="Movies" asp-action="Index" aria-label="Kim Nguyên Cinema">
+                    <span class="brand-mark">KN</span>
+                    <span class="brand-copy"><strong>KIM NGUYÊN</strong><small>CINEMA</small></span>
+                </a>
+                <button class="navbar-toggler cinema-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Mở điều hướng">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
-                    <ul class="navbar-nav flex-grow-1">
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
-                        </li>
+                <div class="navbar-collapse collapse">
+                    <ul class="navbar-nav mx-lg-auto">
+                        <li class="nav-item"><a class="nav-link" asp-controller="Movies" asp-action="Index">PHIM</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Genres" asp-action="Index">THỂ LOẠI</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Privacy">GIỚI THIỆU</a></li>
                     </ul>
-                    <partial name="_LoginPartial" />
+                    <div class="nav-actions">
+                        <partial name="_LoginPartial" />
+                    </div>
                 </div>
             </div>
         </nav>
     </header>
-    <div class="container">
-        <main role="main" class="pb-3">
-            @RenderBody()
-        </main>
-    </div>
 
-    <footer class="border-top footer text-muted">
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="cinema-footer">
         <div class="container">
-            &copy; &copy; @DateTime.Now.Year – 89252020056 – Nguyễn Thị Kim Nguyên - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+            <div class="footer-brand">
+                <span class="brand-mark">KN</span>
+                <div><strong>KIM NGUYÊN CINEMA</strong><small>Không gian điện ảnh cá nhân</small></div>
+            </div>
+            <p>&copy; @DateTime.Now.Year – Nguyễn Thị Kim Nguyên</p>
         </div>
     </footer>
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
